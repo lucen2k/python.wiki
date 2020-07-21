@@ -36,5 +36,9 @@ print ("user list -----------------")
 for user in User.select():
     print(vars(user))
 ```
+|Viewerで確認|
+| ---- |
+|![Viewerで確認](https://github.com/lucen2k/python/blob/master/peewee/user_tbl.db.png)|
+
 ## Class
 * https://github.com/lucen2k/python/tree/master/peewee
