@@ -47,6 +47,8 @@ print(msg)
 
 ```
 ## Source修正
+最初は問題なかったのに、エラーが出て修正
+参照サイト：https://github.com/Legrandin/pycryptodome/issues/155
 ```python
 import base64, re
 from Cryptodome.Cipher import AES
