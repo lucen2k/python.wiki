@@ -21,5 +21,5 @@ json_string = '''
 '''
 
 json_dict = json.loads(json_string)
-```python
+```
 strで定義して、使うときにJsonに変換
